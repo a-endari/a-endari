@@ -1,9 +1,22 @@
 
-# 👋 Hey, I'm Abbas Endari!
+<!-- ==================== HEADER ==================== -->
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=22&duration=3000&pause=900&color=8B5CF6&center=false&vCenter=true&width=850&height=120&lines=Biomedical+Engineer+%F0%9F%A7%AC;Medical+Technology+%26+Software+Enthusiast+%F0%9F%92%BB;Python+Developer+%F0%9F%90%8D;Building+Tools+That+Solve+Real+Problems+%E2%9A%99%EF%B8%8F;Automating+the+Repetitive%2C+Exploring+the+Complex+%F0%9F%A7%A0;Always+Learning.+Always+Building.+%F0%9F%9A%80)](https://git.io/typing-svg)
+<div align="center">
 
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:141321,50:5B3CC4,100:9B59B6&height=200&section=header&text=ABBAS%20ENDARI&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=Engineering%20Ideas%20Into%20Reality&descSize=17&descAlignY=58&animation=fadeIn" width="100%" />
+
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=21&duration=3000&pause=900&color=B794F6&center=true&vCenter=true&width=700&height=60&lines=Biomedical+Engineer+%F0%9F%A7%AC;Python+Developer+%F0%9F%90%8D;Medical+Technology+Enthusiast+%F0%9F%8F%A5;Automation+Enthusiast+%E2%9A%99%EF%B8%8F;Curious+Mind.+Practical+Solutions.+%F0%9F%9A%80)](https://git.io/typing-svg)
+
+<br/>
+
+[![GitHub](https://img.shields.io/badge/GitHub-a--endari-181717?style=for-the-badge&logo=github)](https://github.com/a-endari)
 ![Profile Views](https://komarev.com/ghpvc/?username=a-endari&style=for-the-badge&color=8B5CF6)
+
+</div>
+
+---
+
+<!-- ==================== ABOUT ==================== -->
 
 ## 🧬 About Me
 
@@ -11,88 +24,145 @@ I'm a **Biomedical Engineer (M.Sc.)** with a background in medical technology, b
 
 My interests have gradually expanded into software development, where I enjoy combining engineering principles with programming to solve practical problems.
 
-I particularly enjoy the process of understanding a problem, breaking it down, building a solution, and refining it until everything works as intended.
+I love the entire process: understanding a problem, investigating its root cause, designing a solution, and refining it until everything works as intended.
 
-- 🐍 **Python:** My primary programming language.
-- ⚙️ **Automation:** Eliminating repetitive tasks through code.
-- 🏥 **Medical Technology:** Medical imaging, DICOM, PACS, and healthcare technology.
-- 💻 **Software Development:** Building practical applications and engineering tools.
-- 🔍 **Problem Solving:** Troubleshooting, experimenting, and understanding how things work.
-- 🚀 **Continuous Learning:** Always exploring something new.
+<table>
+<tr>
+<td width="50%" valign="top">
 
-**My philosophy:** If a problem can be solved with code, it's worth exploring. If a repetitive task can be automated, even better!
+### 🧠 What Drives Me
 
-## 🔭 What I'm Currently Working On
+- 🔍 Solving complex technical problems
+- ⚙️ Automating repetitive workflows
+- 🏥 Exploring medical imaging technology
+- 💻 Building practical software tools
+- 📚 Learning something new every day
 
-**DICOM Workstation Inspector**
+</td>
+<td width="50%" valign="top">
 
-An engineering-focused project exploring DICOM workstation inspection, imaging data handling, and medical imaging workflows.
+### 🎯 My Interests
 
-Currently working on:
-- DICOM file parsing and image processing.
-- Transfer syntax and pixel data handling.
-- Image rescaling and windowing.
-- Frame indexing and memory safety.
-- Building a clean, modular Python architecture.
+- 🐍 Python & software development
+- 🩻 DICOM, PACS & medical imaging
+- 🔧 System integration & troubleshooting
+- 🐳 Docker & development environments
+- 🤖 Automation & intelligent workflows
 
-## 🛠️ Technologies & Tools
+</td>
+</tr>
+</table>
 
-### Languages & Development
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-
-### Frameworks & Libraries
-
-![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
-
-### Databases & Development Tools
-
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-![Selenium](https://img.shields.io/badge/Selenium-43B02A?style=for-the-badge&logo=selenium&logoColor=white)
-
-### Editors & Environments
-
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
-![Neovim](https://img.shields.io/badge/Neovim-57A143?style=for-the-badge&logo=neovim&logoColor=white)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![macOS](https://img.shields.io/badge/macOS-000000?style=for-the-badge&logo=apple&logoColor=white)
-![Windows](https://img.shields.io/badge/Windows-0078D4?style=for-the-badge&logo=windows&logoColor=white)
-
-## 📊 GitHub Statistics
-
-<div align="center">
-
-<a href="https://github.com/a-endari">
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=a-endari&show_icons=true&theme=dracula&hide_border=true&count_private=true" />
-</a>
-<a href="https://github.com/a-endari">
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=a-endari&layout=compact&theme=dracula&hide_border=true" />
-</a>
-
-</div>
-
-## 🧠 Beyond the Code
-
-- 🔬 Fascinated by the intersection of engineering, healthcare, and technology.
-- 🤖 Interested in automation and making computers do the boring work.
-- 🌌 Sci-fi enthusiast. Apparently, the future is still not automated enough.
-- 📚 Lifelong learner with an unhealthy curiosity about how things work.
+> **My philosophy:** Stay curious. Understand the problem. Build the solution. Automate the boring stuff.
 
 ---
 
+<!-- ==================== CURRENT PROJECT ==================== -->
+
+## 🚀 What I'm Building
+
+<table>
+<tr>
+<td width="100%">
+
+### 🩻 DICOM Workstation Inspector
+
+An engineering-focused Python project exploring DICOM workstation inspection, imaging data handling, and medical imaging workflows.
+
+**Currently working on:**
+
+- DICOM file parsing and image processing.
+- Explicit transfer syntax support.
+- Pixel data handling and image rescaling.
+- Windowing and frame indexing.
+- Memory safety and modular architecture.
+
+<br/>
+
+**Tech stack**
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+
+</td>
+</tr>
+</table>
+
+---
+
+<!-- ==================== TECH STACK ==================== -->
+
+## 🛠️ Technologies & Tools
+
+### 💻 Programming Languages
+
+<p>
+<img src="https://skillicons.dev/icons?i=python,html,css,sqlite,mysql&theme=dark" />
+</p>
+
+### ⚡ Frameworks & Libraries
+
+<p>
+<img src="https://skillicons.dev/icons?i=flask,bootstrap,tailwind&theme=dark" />
+</p>
+
+### 🔧 Development & Tools
+
+<p>
+<img src="https://skillicons.dev/icons?i=git,github,docker,postman,selenium,vscode,neovim,idea,anaconda&theme=dark" />
+</p>
+
+### 🖥️ Operating Systems
+
+<p>
+<img src="https://skillicons.dev/icons?i=linux,apple,windows&theme=dark" />
+</p>
+
+---
+
+<!-- ==================== GITHUB STATISTICS ==================== -->
+
+## 📊 GitHub Dashboard
+
 <div align="center">
 
-**Stay curious. Build useful things. Automate the boring stuff.** 🚀
+<a href="https://github.com/a-endari">
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=a-endari&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&rank_icon=github" />
+</a>
+
+<a href="https://github.com/a-endari">
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=a-endari&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" />
+</a>
+
+<br/><br/>
+
+<img src="https://streak-stats.demolab.com?user=a-endari&theme=tokyonight&hide_border=true" width="65%" />
+
+</div>
+
+---
+
+<!-- ==================== PERSONAL SIDE ==================== -->
+
+## 🌌 Beyond the Code
+
+- 🔬 Fascinated by the intersection of engineering, healthcare, and technology.
+- 🤖 Always looking for something that could be automated.
+- 🌌 Sci-fi enthusiast. Still waiting for the future to become interesting enough.
+- 🧩 Enjoy troubleshooting almost as much as solving the problem itself.
+- 📖 Lifelong learner with an unhealthy curiosity about how things work.
+
+---
+
+<!-- ==================== FOOTER ==================== -->
+
+<div align="center">
+
+### 💡 "The best way to predict the future is to build it."
+
+<br/>
+
+![Footer](https://capsule-render.vercel.app/api?type=waving&color=0:9B59B6,50:5B3CC4,100:141321&height=120&section=footer)
 
 </div>
